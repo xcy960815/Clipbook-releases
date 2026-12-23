@@ -7,15 +7,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
-      <title>0.0.28</title>
-      <description><![CDATA[<p>See the release notes for details.</p>]]></description>
-      <pubDate>Wed, 23 Dec 2026 06:07:04 GMT</pubDate>
-      <releaseNotesLink>https://github.com/xcy960815/Clipbook-releases/releases/tag/v0.0.28</releaseNotesLink>
+      <title>0.0.29</title>
+      <description><![CDATA[<!doctype html><html><head><meta charset="utf-8"><style>:root{color-scheme:light dark;}body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:13px;line-height:1.55;margin:10px 14px;color:#1d1d1f;background:transparent;}h3{font-size:14px;margin:0 0 8px;}ul{margin:0;padding-left:18px;}li{margin:4px 0;}@media(prefers-color-scheme:dark){body{color:#f5f5f7;}}</style></head><body><h3>Clipbook v0.0.29</h3><ul><li>设置页「启动与更新」显示当前版本号</li><li>新增后台静默检测新版本，发现新版本时在设置页与主面板底部轻提示，不弹窗打扰</li><li>更新弹窗自动展示版本更新日志，并适配浅色与深色外观</li></ul></body></html>]]></description>
+      <pubDate>Wed, 23 Dec 2026 06:24:42 GMT</pubDate>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/xcy960815/Clipbook-releases/releases/download/v0.0.28/Clipbook-v0.0.28-unsigned.app.zip" sparkle:version="28" sparkle:shortVersionString="0.0.28" sparkle:edSignature="y+2+gFB/DF63vXNYqF1Al+dBMzI6yYSlelEWa3hyG87TwnaEQWroOaE2KZ5uriVe34cMzrJt14Ih7EzyrSJOBw==" length="4307019" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/xcy960815/Clipbook-releases/releases/download/v0.0.29/Clipbook-v0.0.29-unsigned.app.zip" sparkle:version="29" sparkle:shortVersionString="0.0.29" sparkle:edSignature="FfZlyBHAWPP81TvkskJMCUwHwegZw7nk/XAz+QpzEbjtZn0O9FMZzTt/sS+1IppC03WwipMUQSkt8AxS8S62DA==" length="4321380" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VVNUsYiiRA+lxlv/vfNYOHyMRQJiiuP0FpAQT1EbtM+BPUPTYZvP6klLKZuLc/vawqHw19QunOwUxli+8tliBA==
-length: 1416
+edSignature: N08rSHwQkNoqzMCcj2CWqjhOUxVEr24tO+ugEiqgqDnhYeRplMrhDmLhDSxglOsj8sxM8f7cxOVJj6l1rDU8Cg==
+length: 1969
 -->
