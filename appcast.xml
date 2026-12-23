@@ -7,15 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Most recent changes with links to updates.</description>
     <language>en</language>
     <item>
-      <title>0.0.26</title>
+      <title>0.0.27</title>
       <description><![CDATA[<p>See the release notes for details.</p>]]></description>
-      <pubDate>Wed, 23 Dec 2026 03:52:35 GMT</pubDate>
-      <releaseNotesLink>https://github.com/xcy960815/Clipbook-releases/releases/tag/v0.0.26</releaseNotesLink>
+      <pubDate>Wed, 23 Dec 2026 05:51:34 GMT</pubDate>
+      <releaseNotesLink>https://github.com/xcy960815/Clipbook-releases/releases/tag/v0.0.27</releaseNotesLink>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/xcy960815/Clipbook-releases/releases/download/v0.0.26/Clipbook-v0.0.26-unsigned.app.zip" sparkle:version="26" sparkle:shortVersionString="0.0.26" sparkle:edSignature="A8as21aEkYWRsXA57jizXFi1ki2kge8GGBZbw8UoY9RG6PxkPirWiIlqExwxGIs/NpzW9IBA93WngnKi2LgwAg==" length="4293349" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/xcy960815/Clipbook-releases/releases/download/v0.0.27/Clipbook-v0.0.27-unsigned.app.zip" sparkle:version="27" sparkle:shortVersionString="0.0.27" sparkle:edSignature="cFcaHgqr4bnPLMYblO7H++HsoQDvFobfU6fyY0OgFD9fdwxFybzZnMAB2gZ0PRJTrPOsztjleIIX9EHGgjU2DA==" length="4307011" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VtPC4tRsobvgzim7UbBqjTN7G/5M6TVWPwPZ/84QNiKa4l/cBMxn3PLOzdJEFraVAmt5vLOfd+BtlbxwGP92BQ==
+edSignature: euabCNwE7DFySa43sTT2nh5zJThNfRACNR0ohhKynWz/RpO792/zLhxyU5+yBKPeWIKGibLKGMs4/QuSBuAoDg==
 length: 1416
 -->
